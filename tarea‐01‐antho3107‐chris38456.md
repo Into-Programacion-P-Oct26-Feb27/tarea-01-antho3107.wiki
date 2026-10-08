@@ -2,20 +2,15 @@
 
 ## Python
 
-Python fue creado en la navidad de 1989 por Guido van Rossum. Es sucesor del lenguaje de ´programación ABC para solucionar sus limitaciones.
-La característica principal es su sintaxis básica y su manera fácil de leer y modificarlo.
-Python actualmente se utiliza para funciones de IA, desarrollo web, ciencia de datos y automatización de tareas. Si, se sigue utilizando precisamente para crear nuevos modelos de IA y para crear videojuegos.
-Un ejemplo de el uso de este lenguaje de programación es la creación de los SIMS 4, es la base de ecosistema de mods creados por los usuarios.
-
 | Aspecto | Información |
 |---|---|
-| Año de creación | |
-| Creador o institución | |
-| ¿Para qué fue creado? | |
-| Característica principal | |
-| ¿Para qué se utiliza actualmente? | |
-| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
-| Ejemplo de uso | |
+| Año de creación | 1989 |
+| Creador o institución | Guido van Rossum |
+| ¿Para qué fue creado? | Para solucionar limitaciones de la programación ABC |
+| Característica principal | Su sintaxis básica y su manera de leer y codificar|
+| ¿Para qué se utiliza actualmente? | Funciones de IA y crear videojuegos|
+| ¿Se sigue utilizando? | Sí, por el uso de inteligencia artificial |
+| Ejemplo de uso | Creación del videojuego de SIMS 4 |
 
 ### Registro:
 
