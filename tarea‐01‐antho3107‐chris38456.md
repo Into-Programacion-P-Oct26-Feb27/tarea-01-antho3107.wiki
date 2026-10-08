@@ -7,6 +7,16 @@ La característica principal es su sintaxis básica y su manera fácil de leer y
 Python actualmente se utiliza para funciones de IA, desarrollo web, ciencia de datos y automatización de tareas. Si, se sigue utilizando precisamente para crear nuevos modelos de IA y para crear videojuegos.
 Un ejemplo de el uso de este lenguaje de programación es la creación de los SIMS 4, es la base de ecosistema de mods creados por los usuarios.
 
+| Aspecto | Información |
+|---|---|
+| Año de creación | |
+| Creador o institución | |
+| ¿Para qué fue creado? | |
+| Característica principal | |
+| ¿Para qué se utiliza actualmente? | |
+| ¿Se sigue utilizando? | Sí / No. Explique brevemente |
+| Ejemplo de uso | |
+
 ### Registro:
 
  * aws: https://aws.amazon.com/es/what-is/python/
